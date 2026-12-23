@@ -32,7 +32,7 @@ launch(
   // callback if failed to launch (optional)
   (fileName, errorMsg) => {
     // log error if any
-  }
+  },
 )
 ```
 
@@ -40,7 +40,7 @@ launch(
 
 An express/connect/webpack-dev-server compatible middleware is also available:
 
-``` js
+```js
 const launchMiddleware = require('launch-editor-middleware')
 
 app.use('/__open-in-editor', launchMiddleware())
@@ -61,28 +61,28 @@ To launch files, send requests to the server like the following:
 ### Supported editors
 
 | Value           | Editor                                                                 | Linux | Windows | macOS |
-| --------------- | ---------------------------------------------------------------------- | :---: | :-----: |  :-:  |
+| --------------- | ---------------------------------------------------------------------- | :---: | :-----: | :---: |
 | `appcode`       | [AppCode](https://www.jetbrains.com/objc/)                             |       |         |   ✓   |
-| `atom`          | [Atom](https://atom.io/)                                               |  ✓    |   ✓     |   ✓   |
+| `atom`          | [Atom](https://atom.io/)                                               |   ✓   |    ✓    |   ✓   |
 | `atom-beta`     | [Atom Beta](https://atom.io/beta)                                      |       |         |   ✓   |
-| `brackets`      | [Brackets](http://brackets.io/)                                        |  ✓    |   ✓     |   ✓   |
-| `clion`         | [Clion](https://www.jetbrains.com/clion/)                              |       |   ✓     |   ✓   |
-| `code`          | [Visual Studio Code](https://code.visualstudio.com/)                   |  ✓    |   ✓     |   ✓   |
-| `code-insiders` | [Visual Studio Code Insiders](https://code.visualstudio.com/insiders/) |  ✓    |   ✓     |   ✓   |
-| `codium`        | [VSCodium](https://github.com/VSCodium/vscodium)                       |  ✓    |   ✓     |   ✓   |
-| `cursor`        | [Cursor](https://www.cursor.com/)                                      |  ✓    |   ✓     |   ✓   |
-| `emacs`         | [Emacs](https://www.gnu.org/software/emacs/)                           |  ✓    |         |       |
-| `idea`          | [IDEA](https://www.jetbrains.com/idea/)                                |  ✓    |   ✓     |   ✓   |
-| `notepad++`     | [Notepad++](https://notepad-plus-plus.org/download/v7.5.4.html)        |       |   ✓     |       |
-| `pycharm`       | [PyCharm](https://www.jetbrains.com/pycharm/)                          |  ✓    |   ✓     |   ✓   |
-| `phpstorm`      | [PhpStorm](https://www.jetbrains.com/phpstorm/)                        |  ✓    |   ✓     |   ✓   |
-| `rider`         | [Rider](https://www.jetbrains.com/rider/)                              |  ✓    |   ✓     |   ✓   |
-| `rubymine`      | [RubyMine](https://www.jetbrains.com/ruby/)                            |  ✓    |   ✓     |   ✓   |
-| `sublime`       | [Sublime Text](https://www.sublimetext.com/)                           |  ✓    |   ✓     |   ✓   |
-| `vim`           | [Vim](http://www.vim.org/)                                             |  ✓    |         |       |
+| `brackets`      | [Brackets](http://brackets.io/)                                        |   ✓   |    ✓    |   ✓   |
+| `clion`         | [Clion](https://www.jetbrains.com/clion/)                              |       |    ✓    |   ✓   |
+| `code`          | [Visual Studio Code](https://code.visualstudio.com/)                   |   ✓   |    ✓    |   ✓   |
+| `code-insiders` | [Visual Studio Code Insiders](https://code.visualstudio.com/insiders/) |   ✓   |    ✓    |   ✓   |
+| `codium`        | [VSCodium](https://github.com/VSCodium/vscodium)                       |   ✓   |    ✓    |   ✓   |
+| `cursor`        | [Cursor](https://www.cursor.com/)                                      |   ✓   |    ✓    |   ✓   |
+| `emacs`         | [Emacs](https://www.gnu.org/software/emacs/)                           |   ✓   |         |       |
+| `idea`          | [IDEA](https://www.jetbrains.com/idea/)                                |   ✓   |    ✓    |   ✓   |
+| `notepad++`     | [Notepad++](https://notepad-plus-plus.org/download/v7.5.4.html)        |       |    ✓    |       |
+| `pycharm`       | [PyCharm](https://www.jetbrains.com/pycharm/)                          |   ✓   |    ✓    |   ✓   |
+| `phpstorm`      | [PhpStorm](https://www.jetbrains.com/phpstorm/)                        |   ✓   |    ✓    |   ✓   |
+| `rider`         | [Rider](https://www.jetbrains.com/rider/)                              |   ✓   |    ✓    |   ✓   |
+| `rubymine`      | [RubyMine](https://www.jetbrains.com/ruby/)                            |   ✓   |    ✓    |   ✓   |
+| `sublime`       | [Sublime Text](https://www.sublimetext.com/)                           |   ✓   |    ✓    |   ✓   |
+| `vim`           | [Vim](http://www.vim.org/)                                             |   ✓   |         |       |
 | `visualstudio`  | [Visual Studio](https://www.visualstudio.com/vs/)                      |       |         |   ✓   |
-| `webstorm`      | [WebStorm](https://www.jetbrains.com/webstorm/)                        |  ✓    |   ✓     |   ✓   |
-| `zed`           | [Zed](https://zed.dev/)                                                |  ✓    |   ✓     |   ✓   |
+| `webstorm`      | [WebStorm](https://www.jetbrains.com/webstorm/)                        |   ✓   |    ✓    |   ✓   |
+| `zed`           | [Zed](https://zed.dev/)                                                |   ✓   |    ✓    |   ✓   |
 
 ### Custom editor support
 
@@ -109,3 +109,15 @@ column=$3
 # call your editor with whatever args it expects
 my-editor -l $line -c $column -f $filename
 ```
+
+## UNC paths on Windows
+
+On Windows, `launch-editor` refuses to open files whose resolved path is a [UNC path](https://learn.microsoft.com/en-us/dotnet/standard/io/file-path-formats#unc-paths), that is, a path that starts with `\\`, such as `\\server\share\file.js`.
+
+When a UNC path points at a remote host, any filesystem operation `launch-editor` performs on it (such as the `fs.existsSync` check used to verify the file before launching the editor) causes Windows to connect to that host over SMB. An attacker who controls the requested file path could point it at a server they control and abuse this to leak the current user's NTLM credentials: Windows automatically attempts NTLM authentication against the remote host, sending the user's NTLM challenge-response, which the attacker can capture for offline cracking or relay to another service (an NTLM relay attack). Because the file path frequently originates from untrusted input (for example, the `file` query parameter handled by `launch-editor-middleware`), `launch-editor` rejects UNC paths up front so it never performs any filesystem operation on them.
+
+When a UNC path is rejected, the error callback is invoked with:
+
+> UNC paths are not supported on Windows to avoid security issues.
+
+If you need to edit a file on a network share, map the share to a drive letter first and pass that path (e.g. `Z:\file.js`) instead.
