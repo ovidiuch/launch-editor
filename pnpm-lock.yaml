@@ -26,16 +26,13 @@ importers:
 
   packages/launch-editor:
     dependencies:
-      picocolors:
-        specifier: ^1.1.1
-        version: 1.1.1
       shell-quote:
         specifier: ^1.10.0
         version: 1.10.0
 
   packages/launch-editor-middleware:
     dependencies:
-      launch-editor:
+      '@skidding/launch-editor':
         specifier: workspace:^
         version: link:../launch-editor
 
@@ -397,9 +394,6 @@ packages:
     resolution: {integrity: sha512-fEHGKCSmUSDPv4uoj8AlD+joPlq3peND+HRYyxFz4KPw4z926S/b8rIuFs2FYJg3BwsxJf6A9/3eIdLaYC+9Dw==}
     engines: {node: '>=4'}
 
-  picocolors@1.1.1:
-    resolution: {integrity: sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==}
-
   picomatch@4.0.7:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
@@ -720,8 +714,6 @@ snapshots:
   package-manager-detector@1.6.0: {}
 
   path-key@2.0.1: {}
-
-  picocolors@1.1.1: {}
 
   picomatch@4.0.7: {}
 

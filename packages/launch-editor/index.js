@@ -9,8 +9,8 @@
  */
 
 const fs = require('fs')
-const path = require('path')
-const colors = require('picocolors')
+// const path = require('path')
+// const colors = require('picocolors')
 const childProcess = require('child_process')
 
 const guessEditor = require('./guess')
@@ -20,15 +20,16 @@ const parseFile = require('./parse-file')
 
 function wrapErrorCallback(cb) {
   return (fileName, errorMessage) => {
-    console.log()
-    console.log(colors.red('Could not open ' + path.basename(fileName) + ' in the editor.'))
-    if (errorMessage) {
-      if (errorMessage[errorMessage.length - 1] !== '.') {
-        errorMessage += '.'
-      }
-      console.log(colors.red('The editor process exited with an error: ' + errorMessage))
-    }
-    console.log()
+    // PATCH[skidding]: Allow clients to handle errors
+    // console.log()
+    // console.log(colors.red('Could not open ' + path.basename(fileName) + ' in the editor.'))
+    // if (errorMessage) {
+    //   if (errorMessage[errorMessage.length - 1] !== '.') {
+    //     errorMessage += '.'
+    //   }
+    //   console.log(colors.red('The editor process exited with an error: ' + errorMessage))
+    // }
+    // console.log()
     if (cb) cb(fileName, errorMessage)
   }
 }

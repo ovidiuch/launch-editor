@@ -1,5 +1,5 @@
 {
-  "name": "launch-editor",
+  "name": "@skidding/launch-editor",
   "version": "2.14.2",
   "description": "launch editor from node.js",
   "keywords": [
@@ -17,11 +17,13 @@
     "url": "git+https://github.com/vitejs/launch-editor.git"
   },
   "main": "index.js",
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "test": "node --test --experimental-test-module-mocks"
   },
   "dependencies": {
-    "picocolors": "^1.1.1",
     "shell-quote": "^1.10.0"
   }
 }

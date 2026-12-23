@@ -26,6 +26,6 @@
     "test": "node --test --experimental-test-module-mocks"
   },
   "dependencies": {
-    "launch-editor": "workspace:^"
+    "@skidding/launch-editor": "workspace:^"
   }
 }
